@@ -1,0 +1,2 @@
+# Keep saved project files byte-for-byte identical across computers.
+files/** -text

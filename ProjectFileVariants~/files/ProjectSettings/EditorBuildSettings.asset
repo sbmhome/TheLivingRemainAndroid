@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/IntroScene.unity
+    guid: 939b0174079fe7748a2b276da140221a
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/MainMenu.unity
+    guid: 4d2e10da4ef076e419386f3ea0b19c79
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/GameCredits.unity
+    guid: 9f3c74e8bc0109148b1b9f3259aa6e15
+  - enabled: 1
+    path: Assets/Main/Scenes/GameManagement.unity
+    guid: 90dfb808c43a77f4091223f6890ab418
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Loading.unity
+    guid: b88862d6510bc634c80ef3f38e22c902
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Campaign-Start.unity
+    guid: 540247e9d4bb4dd4bb7cfe23f0fe3a17
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Compound-Scene-1.unity
+    guid: b2420efbac0e23d4d9d7bb9b5aa8da63
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Compound-Scene0.unity
+    guid: 9399d2e097061f44ab5015d43266e5a3
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene-Connector-CompoundScene0ToScene1.unity
+    guid: 5ed10ef7e098cc1449c41f972a2d537a
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1.unity
+    guid: 35ef908afbcc8a544a6dbd6928488072
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1-A.unity
+    guid: b6541c1c2aaeceb47840a6a408d24d5e
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1-B.unity
+    guid: facf59402de688a47ba1b0142259b326
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1-C.unity
+    guid: 90eeb014251d4d2458a6fe9b569f8e0d
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1-D.unity
+    guid: 48ae9c581f638b24f801002f6ad2c443
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1-E.unity
+    guid: 50ea976aebbe3fe4fa812ef7de759bdc
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1-F.unity
+    guid: c1aa5157c133f874cb0d48a1a5e0c5d8
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene-Connector-Scene1-FToScene1-G.unity
+    guid: 59a91ad89b56d6a44a1615978ef7ca18
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1-G.unity
+    guid: 694660f5f7ac624458623525c5aadd8f
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene-Connector-SmokeStackToAirDuct.unity
+    guid: 5fbb0550d7e91d14cbf8b35d782a1d1d
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1-H.unity
+    guid: 3092a1accee370349aadc8c5f2d07935
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene-Connector-AirDuctToHallway.unity
+    guid: 9cf320eae9a294e4898341e147711ebd
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1-K.unity
+    guid: 02cbcfb27f3e52747bbbae8f7174f8aa
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene-Connector-HallwayToMainFactory.unity
+    guid: 890cf2f42817d6c48a99d037fee22e01
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1-L.unity
+    guid: 1bbefce443ce61a468b25aab83aa408f
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1-UtilityRoomHallway.unity
+    guid: 4f4cfb09ed9d921419ad4948472a9944
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1-UtilityRoomToSewer.unity
+    guid: 8846fbb927805fc409aed53d8c8895cd
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1-Sewer.unity
+    guid: e2c8bc5957864d1499cc977e441b7ddb
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene1-SewerToSuburb.unity
+    guid: e753db4214b4f7442814c7476640120c
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene3-Suburb.unity
+    guid: 3dc389725252ec046aa40e2312693bec
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene-Connector-SuburbToBasements.unity
+    guid: fbda7d7b0d6a5a846aaceb6a08a734f4
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene3-Basements.unity
+    guid: 23aadd22cfc7f4743854e62c53aaf135
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene3-Basements2.unity
+    guid: 2d866f340e9d28d4591d6b713c9edd7f
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene3-Culdesac.unity
+    guid: 1ea5e32f0b185f947b86181b228bd9d1
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene-Connector-CuldesacToMedicalTent.unity
+    guid: d46705272ccd1914f8cc19236b9c6afc
+  - enabled: 1
+    path: Assets/Main/_MainAndroid/Scenes/Scene3-Suburb-MedicalTent.unity
+    guid: 27806422deeec97448feaf90b1993849
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: e5596906fbc30734e960b5c5d4ed6a55,
+      type: 2}
+    Unity.XR.OpenVR.Settings: {fileID: 11400000, guid: d37478df4efb5ce448a9850c31c198af,
+      type: 2}
+    com.unity.addressableassets: {fileID: 11400000, guid: a02d2e1976e7d8c4d8e0edaef45364e0,
+      type: 2}
+    com.unity.localization.settings: {fileID: 11400000, guid: 0e19fcc4843730943887a9fe2606a1c7,
+      type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 553e5f784e883a44ab2f7420c800a495,
+      type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: eb167104aa26f4247b7953a49847801c,
+      type: 2}
